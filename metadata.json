@@ -1,0 +1,6 @@
+{
+  "name": "App Builder",
+  "description": "Offline-first visual app-planning workbench and commercial-free resource compiler.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
